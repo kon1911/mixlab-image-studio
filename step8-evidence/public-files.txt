@@ -11,6 +11,7 @@ gallery/03-ai-security.png
 IMAGE_CREDITS.md
 index.html
 poster.js
+PUBLIC_TEST_REPORT.md
 README.md
 SECURITY_REPORT.md
 step5-tests/normal.json

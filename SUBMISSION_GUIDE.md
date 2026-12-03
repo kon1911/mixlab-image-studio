@@ -1,10 +1,10 @@
 # MIXLAB 과제 제출 안내
 
-## 제출란 초안
+## 제출란 작성용
 
-**결과물 URL** — 배포 후 비로그인 접속을 확인한 주소를 입력한다.  
-**저장소 URL** — 공개 저장소 생성 후 확인한 주소를 입력한다.  
-**소스 URL** — 최종 제출 커밋의 전체 SHA를 포함하는 공개 tree URL을 입력한다.
+**결과물 URL** — [MIXLAB 열기](https://kon1911.github.io/mixlab-image-studio/)  
+**저장소 URL** — [kon1911/mixlab-image-studio](https://github.com/kon1911/mixlab-image-studio)  
+**소스 URL** — 배포 버전과 대조한 전체 SHA의 tree URL은 커밋 확정 후 제공한 최종 제출 문구에서 복사한다.
 
 1. **어디로 가나요?** 결과물 URL을 브라우저에서 엽니다. MIXLAB 편집기와 중앙 캔버스가 보입니다.
 2. **무엇을 하나요?** PNG나 JPEG를 업로드하고 문구, 색상, 크기, 위치를 수정합니다. 비율을 바꿔 PNG를 내려받고, 템플릿 저장과 JSON 내보내기·가져오기를 시험합니다.
@@ -21,6 +21,6 @@
 
 [최종 편집 화면](step9-evidence/editor.png) · [완성 포스터 3장](gallery) · [설정 JSON](examples/mixlab-cybersecurity-templates.json) · [극단 입력 보고서](TEST_REPORT.md) · [수정 전](step6-evidence/before-whitespace.png) / [수정 후](step6-evidence/after-whitespace.png) · [PNG 비교](step6-evidence/comparison) · [이미지 출처](IMAGE_CREDITS.md) · [보안](SECURITY_REPORT.md) · [평가표](EVALUATION_CHECKLIST.md)
 
-## 공개 후 확정할 사항
+## 공개 환경 시험
 
-저장소 설정에서 Pages 소스를 Deploy from a branch, main, / (root)로 선택한다. 배포 후 로그인하지 않은 새 브라우저에서 결과물과 저장소를 확인한다. 공개 HTTPS 환경의 기능·보안 검사 결과를 반영한 뒤 마지막 커밋의 전체 SHA를 확인하고, 제출란에는 그 SHA가 포함된 소스 URL을 사용한다. 자기 자신을 가리키는 SHA를 커밋 안에 넣으면 SHA가 바뀌므로 제출란에서 최종 주소를 확정한다.
+[공개 환경 최종 테스트](PUBLIC_TEST_REPORT.md)에서 Chrome 시크릿 23개 항목과 Edge 추가 검사 결과를 확인할 수 있다.

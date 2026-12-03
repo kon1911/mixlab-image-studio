@@ -4,7 +4,7 @@
 
 ## 사용 방법
 
-1. 공개 후 프로젝트 사이트에 접속한다. 로컬에서는 이 폴더의 index.html을 브라우저로 열거나 정적 HTTP 서버에서 폴더를 제공한다.
+1. [MIXLAB 공개 편집기](https://kon1911.github.io/mixlab-image-studio/)에 접속한다. 로컬에서는 이 폴더의 index.html을 브라우저로 열거나 정적 HTTP 서버에서 폴더를 제공한다.
 2. **이미지 업로드**에서 PNG 또는 JPEG를 선택한다. 이미지 없이도 기본 포스터를 편집할 수 있다.
 3. 오른쪽 패널에 문구를 입력한다. 여러 줄 입력, 크기, 색상, 굵기, 정렬, 줄 간격이 실시간으로 반영된다.
 4. 마우스나 터치로 캔버스 위의 문구를 옮긴다.
@@ -29,4 +29,4 @@ STEP 6 로컬 Chrome에서 극단 입력 12건과 추가 예외 11건이 최종 
 
 ## 보고서
 
-[극단 입력과 수정 전후](TEST_REPORT.md) · [갤러리 제작·재현](GALLERY_REPORT.md) · [이미지 출처·사용 근거](IMAGE_CREDITS.md) · [보안 검증](SECURITY_REPORT.md) · [제출 안내](SUBMISSION_GUIDE.md) · [평가 체크리스트](EVALUATION_CHECKLIST.md)
+[극단 입력과 수정 전후](TEST_REPORT.md) · [갤러리 제작·재현](GALLERY_REPORT.md) · [이미지 출처·사용 근거](IMAGE_CREDITS.md) · [보안 검증](SECURITY_REPORT.md) · [제출 안내](SUBMISSION_GUIDE.md) · [평가 체크리스트](EVALUATION_CHECKLIST.md) · [공개 환경 테스트 23건](PUBLIC_TEST_REPORT.md)
