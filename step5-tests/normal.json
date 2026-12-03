@@ -1,0 +1,58 @@
+{
+  "app": "MIXLAB",
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-02T14:14:26.786Z",
+  "templates": [
+    {
+      "id": "96cc9785-3d22-4c13-b919-83e31176b9d5",
+      "name": "정보 보안",
+      "settings": {
+        "ratio": "1:1",
+        "text": "한글 “&” <카드> ✨\n두 번째 줄",
+        "x": 0.05,
+        "y": 0.565,
+        "size": 150,
+        "color": "#ffffff",
+        "weight": "900",
+        "align": "left",
+        "leading": 1.2
+      },
+      "createdAt": "2026-12-02T14:14:26.690Z",
+      "updatedAt": "2026-12-02T14:14:26.690Z"
+    },
+    {
+      "id": "c721f9c1-d028-465f-9de8-791287dfc10f",
+      "name": "행사 & 할인",
+      "settings": {
+        "ratio": "4:5",
+        "text": "한글 “&” <카드> ✨\n두 번째 줄",
+        "x": 0.08,
+        "y": 0.26,
+        "size": 138,
+        "color": "#ffae78",
+        "weight": "900",
+        "align": "left",
+        "leading": 1.2
+      },
+      "createdAt": "2026-12-02T14:14:26.727Z",
+      "updatedAt": "2026-12-02T14:14:26.727Z"
+    },
+    {
+      "id": "9d17684e-f879-4a7f-b87c-c053fc2b71d4",
+      "name": "문구 카드 ✨",
+      "settings": {
+        "ratio": "9:16",
+        "text": "한글 “&” <카드> ✨\n두 번째 줄",
+        "x": 0.22,
+        "y": 0.42,
+        "size": 84,
+        "color": "#eedaff",
+        "weight": "400",
+        "align": "center",
+        "leading": 1.5
+      },
+      "createdAt": "2026-12-02T14:14:26.776Z",
+      "updatedAt": "2026-12-02T14:14:26.776Z"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "browser": "Chrome/158.0.8127.107",
+  "results": [
+    {
+      "poster": "01-phishing-awareness",
+      "template": "Phishing Awareness",
+      "layout": {
+        "left": 64.00001820537193,
+        "top": 744.9998894263199,
+        "width": 769,
+        "height": 178,
+        "lines": [
+          "의심스러운 링크,",
+          "클릭하기 전에 한 번 더."
+        ],
+        "truncated": false
+      },
+      "width": 1080,
+      "height": 1080,
+      "differentPixels": 0,
+      "restoredDifferentPixels": 0
+    },
+    {
+      "poster": "02-password-security",
+      "template": "Password Security",
+      "layout": {
+        "left": 63.999881424629166,
+        "top": 202.98325977124034,
+        "width": 762,
+        "height": 222,
+        "lines": [
+          "당신의 비밀번호는",
+          "안전한가요?"
+        ],
+        "truncated": false
+      },
+      "width": 1080,
+      "height": 1350,
+      "differentPixels": 0,
+      "restoredDifferentPixels": 0
+    },
+    {
+      "poster": "03-ai-security",
+      "template": "AI Security",
+      "layout": {
+        "left": 64.00012775960755,
+        "top": 1412.011628974707,
+        "width": 821,
+        "height": 216,
+        "lines": [
+          "AI를 믿기 전에,",
+          "한 번 더 검증하세요."
+        ],
+        "truncated": false
+      },
+      "width": 1080,
+      "height": 1920,
+      "differentPixels": 0,
+      "restoredDifferentPixels": 0
+    }
+  ]
+}

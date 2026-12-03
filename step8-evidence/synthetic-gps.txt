@@ -1,0 +1,11 @@
+GPS tag 1 = N
+GPS tag 2 = 4294967296 4294967296 4294967296
+GPS tag 3 = E
+GPS tag 4 = 4294967296 4294967296 4294967296
+Reader: Windows Imaging Component via BitmapDecoder and BitmapMetadata.GetQuery
+Source: generated 320 x 180 JPEG, EXIF APP1, synthetic Null Island control
+Latitude: N, 0/1 degrees, 0/1 minutes, 0/1 seconds
+Longitude: E, 0/1 degrees, 0/1 minutes, 0/1 seconds
+WIC packed rational 4294967296 represents numerator 0 and denominator 1.
+Original JPEG SHA-256: 16033A34E31BB498230527163CB7E771111079ED6CEAE052D1C5C65437CE25A5
+The source is retained outside the public file list. The three PNG results are recorded in png-metadata.json.

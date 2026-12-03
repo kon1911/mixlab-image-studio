@@ -1,0 +1,2 @@
+Chrome/158.0.8127.107
+T06 FAIL {"equal":false,"ellipsis":true,"length":120,"notice":"문구가 캔버스 높이를 넘었어요. 전체를 표시하려면 글자 크기를 줄여 주세요."}

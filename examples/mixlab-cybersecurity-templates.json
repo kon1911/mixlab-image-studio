@@ -1,0 +1,58 @@
+{
+  "app": "MIXLAB",
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-03T02:34:51.217Z",
+  "templates": [
+    {
+      "id": "50f28ce1-9988-4e29-b089-dcd459ddf596",
+      "name": "Phishing Awareness",
+      "settings": {
+        "ratio": "1:1",
+        "text": "의심스러운 링크,\n클릭하기 전에 한 번 더.",
+        "x": 0.05925927611608512,
+        "y": 0.6898147124317777,
+        "size": 74,
+        "color": "#f2f8ff",
+        "weight": "700",
+        "align": "left",
+        "leading": 1.2
+      },
+      "createdAt": "2026-12-03T02:34:48.959Z",
+      "updatedAt": "2026-12-03T02:34:48.959Z"
+    },
+    {
+      "id": "32964b9b-1497-4ea2-983f-9e54feba427f",
+      "name": "Password Security",
+      "settings": {
+        "ratio": "4:5",
+        "text": "당신의 비밀번호는\n안전한가요?",
+        "x": 0.05925914946724923,
+        "y": 0.15035797020091876,
+        "size": 92,
+        "color": "#f2f8ff",
+        "weight": "700",
+        "align": "left",
+        "leading": 1.2
+      },
+      "createdAt": "2026-12-03T02:34:49.643Z",
+      "updatedAt": "2026-12-03T02:34:49.643Z"
+    },
+    {
+      "id": "ff94b0f6-50e2-432b-9ef2-f5cfa29849ce",
+      "name": "AI Security",
+      "settings": {
+        "ratio": "9:16",
+        "text": "AI를 믿기 전에,\n한 번 더 검증하세요.",
+        "x": 0.05925937755519218,
+        "y": 0.7354227234243266,
+        "size": 90,
+        "color": "#f2f8ff",
+        "weight": "700",
+        "align": "left",
+        "leading": 1.2
+      },
+      "createdAt": "2026-12-03T02:34:50.597Z",
+      "updatedAt": "2026-12-03T02:34:50.597Z"
+    }
+  ]
+}

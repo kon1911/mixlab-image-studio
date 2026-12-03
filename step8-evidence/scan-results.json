@@ -1,0 +1,87 @@
+{
+  "filesChecked": [
+    "mixlab/editor.js",
+    "mixlab/examples/mixlab-cybersecurity-templates.json",
+    "mixlab/GALLERY_REPORT.md",
+    "mixlab/IMAGE_CREDITS.md",
+    "mixlab/index.html",
+    "mixlab/poster.js",
+    "mixlab/SECURITY_REPORT.md",
+    "mixlab/studio.css",
+    "mixlab/template-file.js",
+    "mixlab/templates.js",
+    "mixlab/TEST_REPORT.md",
+    "step5-tests/normal.json",
+    "step5-tests/STEP5_TEST_REPORT.md",
+    "step6-evidence/after.txt",
+    "step6-evidence/before.txt",
+    "step6-evidence/regression.txt",
+    "step7-evidence/campaign-art.cjs",
+    "step7-evidence/verification.json",
+    "step8-evidence/browser-checks.txt",
+    "step8-evidence/network.json",
+    "step8-evidence/png-metadata.json",
+    "step8-evidence/public-files.txt",
+    "step8-evidence/regression.txt",
+    "step8-evidence/scan-results.json",
+    "step8-evidence/storage.json",
+    "step8-evidence/synthetic-gps.txt",
+    "expanded-fixtures/align.json",
+    "expanded-fixtures/bad-syntax.json",
+    "expanded-fixtures/color.json",
+    "expanded-fixtures/conflict.json",
+    "expanded-fixtures/coordinate.json",
+    "expanded-fixtures/date.json",
+    "expanded-fixtures/double-id.json",
+    "expanded-fixtures/empty.json",
+    "expanded-fixtures/extra-fields.json",
+    "expanded-fixtures/leading.json",
+    "expanded-fixtures/missing-id.json",
+    "expanded-fixtures/missing.json",
+    "expanded-fixtures/normal.json",
+    "expanded-fixtures/not-array.json",
+    "expanded-fixtures/ratio.json",
+    "expanded-fixtures/size.json",
+    "expanded-fixtures/too-large.json",
+    "expanded-fixtures/version.json",
+    "expanded-fixtures/weight.json",
+    "expanded-fixtures/wrong-app.json",
+    "expanded-backup/editor.js",
+    "expanded-backup/index.html",
+    "expanded-backup/poster.js",
+    "expanded-backup/studio.css",
+    "expanded-backup/template-file.js",
+    "expanded-backup/templates.js"
+  ],
+  "patternCandidates": [
+    {
+      "file": "mixlab/GALLERY_REPORT.md",
+      "category": "street"
+    },
+    {
+      "file": "mixlab/SECURITY_REPORT.md",
+      "category": "street"
+    },
+    {
+      "file": "mixlab/template-file.js",
+      "category": "path"
+    },
+    {
+      "file": "mixlab/TEST_REPORT.md",
+      "category": "street"
+    },
+    {
+      "file": "step7-evidence/campaign-art.cjs",
+      "category": "path"
+    },
+    {
+      "file": "expanded-fixtures/extra-fields.json",
+      "category": "credential"
+    },
+    {
+      "file": "expanded-backup/template-file.js",
+      "category": "path"
+    }
+  ],
+  "sensitiveFilenames": []
+}

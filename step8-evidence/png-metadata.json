@@ -1,0 +1,396 @@
+{
+  "publicImages": 27,
+  "syntheticExports": 3,
+  "files": [
+    {
+      "file": "mixlab/assets/backgrounds/01-phishing-background.png",
+      "width": 1080,
+      "height": 1080,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "4ae926d4c674e9957a582e8f345ed4a277d8d8950d57b8672bb5ea5510e2c8ed"
+    },
+    {
+      "file": "mixlab/assets/backgrounds/02-password-background.png",
+      "width": 1080,
+      "height": 1350,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "90905ac06b4d738eaf467483435ae39b9b5bb6e3e426ef0f55c19c205d12879a"
+    },
+    {
+      "file": "mixlab/assets/backgrounds/03-ai-background.png",
+      "width": 1080,
+      "height": 1920,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "960ff04170f3a70e069f058b43e32da298dd4aa5886092076b339db17769f883"
+    },
+    {
+      "file": "mixlab/gallery/01-phishing-awareness.png",
+      "width": 1080,
+      "height": 1080,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "eb7426b1c892d3ed3f2096f53cbff0fa51209335040311c4f1ea1e5b26606240"
+    },
+    {
+      "file": "mixlab/gallery/02-password-security.png",
+      "width": 1080,
+      "height": 1350,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "b2fef56f4fd5e644af8641c2413fff0e9942469a01e5e82791959284747af3b1"
+    },
+    {
+      "file": "mixlab/gallery/03-ai-security.png",
+      "width": 1080,
+      "height": 1920,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "6ec8da2b6878df0cee6f68fdafb1ed053528343759afa4930e4020ec597dd678"
+    },
+    {
+      "file": "step6-evidence/after-whitespace.png",
+      "width": 1440,
+      "height": 900,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "a448666aef773249badab5ca40c397d0f4e2f81666c4e0bb885f35dccbaa8029"
+    },
+    {
+      "file": "step6-evidence/before-whitespace.png",
+      "width": 1440,
+      "height": 900,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "a6efd94a92fbe4a8208be7e464e045f6ca41cfc7acad9556f532eb15442357b6"
+    },
+    {
+      "file": "step6-evidence/comparison/alpha-1x1-download.png",
+      "width": 1080,
+      "height": 1080,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "9dcc0122455eb21853c8ecfc6dbbe3e47c664b941eed393e9192ea9ac520c5f6"
+    },
+    {
+      "file": "step6-evidence/comparison/alpha-1x1-preview.png",
+      "width": 1080,
+      "height": 1080,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "9dcc0122455eb21853c8ecfc6dbbe3e47c664b941eed393e9192ea9ac520c5f6"
+    },
+    {
+      "file": "step6-evidence/comparison/alpha-4x5-download.png",
+      "width": 1080,
+      "height": 1350,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "fd0e8e185e92cf11cf2e497fbce83ab0af5b3940687755e0ba432eef00362063"
+    },
+    {
+      "file": "step6-evidence/comparison/alpha-4x5-preview.png",
+      "width": 1080,
+      "height": 1350,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "fd0e8e185e92cf11cf2e497fbce83ab0af5b3940687755e0ba432eef00362063"
+    },
+    {
+      "file": "step6-evidence/comparison/alpha-9x16-download.png",
+      "width": 1080,
+      "height": 1920,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "3ffb5a3be2120f8a9ffdae3e27802e8c0b0b219b2557d6942b93309cf8e34f12"
+    },
+    {
+      "file": "step6-evidence/comparison/alpha-9x16-preview.png",
+      "width": 1080,
+      "height": 1920,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "3ffb5a3be2120f8a9ffdae3e27802e8c0b0b219b2557d6942b93309cf8e34f12"
+    },
+    {
+      "file": "step6-evidence/inputs/alpha.png",
+      "width": 300,
+      "height": 300,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "707e0b479e3fce4afe20aaef0a354b719d3b0645b7b43bb768581fac2718ed24"
+    },
+    {
+      "file": "step6-evidence/inputs/tall.png",
+      "width": 200,
+      "height": 4000,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "0583fb4838e87399cbcfcc971c0a4884a1c97327472d6144ceb48bcc99cd1ebd"
+    },
+    {
+      "file": "step6-evidence/inputs/wide.png",
+      "width": 4000,
+      "height": 200,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "33170afe5440441dad1a45d22cb8ee47b999420d8364fd328a43730f67b1773e"
+    },
+    {
+      "file": "step6-evidence/large-rejected.png",
+      "width": 1440,
+      "height": 900,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "8a3061ff2e2b982091c261546f42e042c5734ef052139afed286b01138ca8677"
+    },
+    {
+      "file": "step6-evidence/mixed-text.png",
+      "width": 1440,
+      "height": 900,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "0cb9e13deddeffda6dd91e859a7c9ece551c5ff0045a07f40b31f7f3a0c70531"
+    },
+    {
+      "file": "step6-evidence/unicode-text.png",
+      "width": 1440,
+      "height": 900,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "988dcf7221a33ce32352dc9a88a17bc18118fa6eea34140081424bf38e07b840"
+    },
+    {
+      "file": "step7-evidence/01-phishing-awareness-editor.png",
+      "width": 1560,
+      "height": 1040,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "d04151d8b4a76ce7eac136f12af3567eeec8aecb9825d011e2b1de06296df80c"
+    },
+    {
+      "file": "step7-evidence/01-phishing-awareness-preview.png",
+      "width": 1080,
+      "height": 1080,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "eb7426b1c892d3ed3f2096f53cbff0fa51209335040311c4f1ea1e5b26606240"
+    },
+    {
+      "file": "step7-evidence/02-password-security-editor.png",
+      "width": 1560,
+      "height": 1040,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "2e9b92ee2f00fdf3dbe4f5e48a44267fe8fbaf6bf21a382ef063d72e59e45160"
+    },
+    {
+      "file": "step7-evidence/02-password-security-preview.png",
+      "width": 1080,
+      "height": 1350,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "b2fef56f4fd5e644af8641c2413fff0e9942469a01e5e82791959284747af3b1"
+    },
+    {
+      "file": "step7-evidence/03-ai-security-editor.png",
+      "width": 1560,
+      "height": 1040,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "0709b4ae4e85c852ef3a3505bcdb9f0f25801515ed55653093999f2aeb22cb8a"
+    },
+    {
+      "file": "step7-evidence/03-ai-security-preview.png",
+      "width": 1080,
+      "height": 1920,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "6ec8da2b6878df0cee6f68fdafb1ed053528343759afa4930e4020ec597dd678"
+    },
+    {
+      "file": "step7-evidence/gallery-preview.png",
+      "width": 1100,
+      "height": 640,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "8a1d8b4e3ae252f05551d6c2ff79621575953df2c464f435b08b10e4d419acd2"
+    },
+    {
+      "file": "synthetic-test-result-1x1.png",
+      "width": 1080,
+      "height": 1080,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "cc23578e805e245c79325938a7141c354209bdceafc3587f7a86d396bef19d56"
+    },
+    {
+      "file": "synthetic-test-result-4x5.png",
+      "width": 1080,
+      "height": 1350,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "c92c095676ec7b21225f375381b61b3d5d8a161f367ab0fa3b1be4026ac26773"
+    },
+    {
+      "file": "synthetic-test-result-9x16.png",
+      "width": 1080,
+      "height": 1920,
+      "chunks": [
+        "IHDR",
+        "IDAT",
+        "IEND"
+      ],
+      "other": [],
+      "trailingBytes": 0,
+      "sha256": "6e38c1b8af342fdd3b723e2db55f4f2d67285943934efbf712aab67773cc4721"
+    }
+  ]
+}

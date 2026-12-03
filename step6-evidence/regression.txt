@@ -1,0 +1,87 @@
+CRUD
+PASS 3 presets immutable and loadable
+PASS blank rejected
+PASS 3 creates and thumbnail list
+PASS load retains uploaded image
+PASS rename and update preserves id/date/neighbors
+PASS updated settings restored after reload
+PASS cancel delete then delete only selected, canvas unchanged
+PASS deleted record stays deleted after reload
+PASS mobile save and load
+PASS quota failure preserves storage
+PASS corrupt storage preserved
+
+편집
+PASS PNG upload
+PASS mixed Korean/English and multiline input
+PASS text edit redraw
+PASS size
+PASS color
+PASS weight
+PASS alignment
+PASS JPEG replacement preserves text and style
+PASS unsupported preserves entire canvas
+PASS corrupt PNG preserves entire canvas
+PASS mouse drag at desktop scale
+PASS mobile edit and redraw
+PASS touch drag at mobile scale
+PASS blank input clears text
+PASS long text remains bounded
+
+PNG 출력
+mixlab-1x1.png opened; pixel mismatches: 0 chunks: IHDR,IDAT,IEND
+PASS upload 160x400
+PASS ratio, styles, position, crop 1:1
+mixlab-1x1.png opened; pixel mismatches: 0 chunks: IHDR,IDAT,IEND
+PASS ratio, styles, position, crop 4:5
+mixlab-4x5.png opened; pixel mismatches: 0 chunks: IHDR,IDAT,IEND
+PASS ratio, styles, position, crop 9:16
+mixlab-9x16.png opened; pixel mismatches: 0 chunks: IHDR,IDAT,IEND
+PASS upload 400x160
+PASS ratio, styles, position, crop 1:1
+PASS ratio, styles, position, crop 4:5
+PASS ratio, styles, position, crop 9:16
+PASS upload 256x256
+PASS ratio, styles, position, crop 1:1
+PASS ratio, styles, position, crop 4:5
+PASS ratio, styles, position, crop 9:16
+PASS rapid switches and template save enabled
+PASS encoding error and retry enabled
+
+JSON 원본 프로필
+PASS source profile: 3 creates, real download mixlab-templates-2026-12-03.json, Chrome opened file, Korean/special characters
+
+JSON 복원 프로필
+normal.json | 템플릿 가져오기가 완료되었습니다. 추가 3개 · 중복 건너뜀 0개
+normal.json | 템플릿 가져오기가 완료되었습니다. 추가 0개 · 중복 건너뜀 3개
+PASS restored template loads
+PASS restored edit
+PASS restored delete
+normal.json | 템플릿 가져오기가 완료되었습니다. 추가 1개 · 중복 건너뜀 2개
+PASS mobile buttons fit
+PASS mobile export re-opened; 4 records
+bad-syntax.json | JSON 형식이 올바르지 않습니다.
+empty.json | JSON 파일이 비어 있습니다.
+missing.json | 파일 필수 데이터가 누락되었습니다 (exportedAt).
+wrong-app.json | MIXLAB 템플릿 파일이 아닙니다.
+version.json | 지원하지 않는 파일 버전입니다.
+not-array.json | 템플릿 목록은 배열이어야 합니다.
+missing-id.json | 2번째 템플릿 필수 데이터가 누락되었습니다 (id).
+double-id.json | 파일 안에 중복된 템플릿 ID가 있습니다.
+conflict.json | 기존 템플릿과 ID가 충돌합니다. 가져오기를 취소했어요.
+ratio.json | 2번째 템플릿의 이미지 비율 값이 올바르지 않습니다.
+coordinate.json | 2번째 템플릿의 좌표 값이 올바르지 않습니다.
+size.json | 2번째 템플릿의 글자 크기 값이 올바르지 않습니다.
+color.json | 2번째 템플릿의 색상 값이 올바르지 않습니다.
+align.json | 2번째 템플릿의 정렬 값이 올바르지 않습니다.
+weight.json | 2번째 템플릿의 굵기 값이 올바르지 않습니다.
+leading.json | 2번째 템플릿의 줄 간격 값이 올바르지 않습니다.
+date.json | 2번째 템플릿의 날짜 값이 올바르지 않습니다.
+too-large.json | JSON 파일 크기는 16 MiB 이하여야 합니다.
+extra-fields.json | 브라우저 저장 공간이 부족해요. 기존 템플릿은 유지했어요.
+extra-fields.json | 템플릿 가져오기가 완료되었습니다. 추가 1개 · 중복 건너뜀 0개
+PASS unknown fields excluded, literal text
+PASS storage and current canvas unchanged on every rejection
+
+브라우저 재실행
+PASS closed browser reopened, library retained
