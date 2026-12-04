@@ -29,8 +29,10 @@ STEP 6 로컬 Chrome에서 극단 입력 12건과 추가 예외 11건이 최종 
 
 ## 보고서
 
-[극단 입력과 수정 전후](TEST_REPORT.md) · [갤러리 제작·재현](GALLERY_REPORT.md) · [이미지 출처·사용 근거](IMAGE_CREDITS.md) · [보안 검증](SECURITY_REPORT.md) · [제출 안내](SUBMISSION_GUIDE.md) · [평가 체크리스트](EVALUATION_CHECKLIST.md) · [공개 환경 테스트 23건](PUBLIC_TEST_REPORT.md)
+[극단 입력과 수정 전후](TEST_REPORT.md) · [갤러리 제작·재현](GALLERY_REPORT.md) · [이미지 출처·사용 근거](IMAGE_CREDITS.md) · [보안 검증](SECURITY_REPORT.md) · [제출 안내](SUBMISSION_GUIDE.md) · [평가 체크리스트](EVALUATION_CHECKLIST.md) · [STEP 9·10 공개 환경 테스트](PUBLIC_TEST_REPORT.md)
 
 ## 한글 글씨체
 
 오른쪽 글씨체 메뉴에서 표본을 보고 서체를 선택한다. 본고딕과 본명조는 굵기를 조절할 수 있고, 나머지 세 서체는 고유 굵기를 사용한다. 기본 글씨체로 초기화하면 이전 포스터를 그대로 재현할 수 있다. 글씨체 선택은 템플릿 및 JSON에 함께 저장된다. [예시 이미지](gallery/font-examples) · [서체 출처](FONT_CREDITS.md) · [검증 기록](FONT_TEST_REPORT.md)
+
+공개 편집기에서 기본 서체와 신규 다섯 서체의 PNG를 각각 세 비율로 내려받았다. 18개 모두 미리보기와 픽셀이 일치했다. [공개 환경 측정 결과](PUBLIC_TEST_REPORT.md)

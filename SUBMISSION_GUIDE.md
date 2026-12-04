@@ -19,12 +19,12 @@
 
 ## 제출 증거
 
-[최종 편집 화면](step9-evidence/editor.png) · [완성 포스터 3장](gallery) · [설정 JSON](examples/mixlab-cybersecurity-templates.json) · [극단 입력 보고서](TEST_REPORT.md) · [수정 전](step6-evidence/before-whitespace.png) / [수정 후](step6-evidence/after-whitespace.png) · [PNG 비교](step6-evidence/comparison) · [이미지 출처](IMAGE_CREDITS.md) · [보안](SECURITY_REPORT.md) · [평가표](EVALUATION_CHECKLIST.md)
+[STEP 9 편집 화면](step9-evidence/editor.png) · [완성 포스터 3장](gallery) · [설정 JSON](examples/mixlab-cybersecurity-templates.json) · [극단 입력 보고서](TEST_REPORT.md) · [수정 전](step6-evidence/before-whitespace.png) / [수정 후](step6-evidence/after-whitespace.png) · [PNG 비교](step6-evidence/comparison) · [이미지 출처](IMAGE_CREDITS.md) · [보안](SECURITY_REPORT.md) · [평가표](EVALUATION_CHECKLIST.md)
 
 ## 공개 환경 시험
 
-[공개 환경 최종 테스트](PUBLIC_TEST_REPORT.md)에서 Chrome 시크릿 23개 항목과 Edge 추가 검사 결과를 확인할 수 있다.
+[공개 환경 최종 테스트](PUBLIC_TEST_REPORT.md)에서 STEP 9의 Chrome·Edge 결과와 STEP 10의 공개 서체·편집 검사 결과를 확인할 수 있다.
 
-## STEP 10 로컬 검토
+## STEP 10 공개 버전 재현
 
-로컬 index.html을 열고 오른쪽 글씨체 메뉴에서 서체를 고른 뒤 예시와 비교한다. 아래 문서는 로컬 후보 버전의 기록이다. 현재 공개 주소는 STEP 9 배포판을 가리킨다. [서체별 예시](gallery/font-examples) · [검증 보고서](FONT_TEST_REPORT.md)
+위 결과물 URL을 로그인 없이 열고 글씨체 메뉴에서 주아체를 선택한다. 한글 문구를 입력하고 세로 비율로 바꿔 PNG를 내려받는다. 템플릿에 저장한 뒤 새로고침해 주아체가 복원되는지 확인한다. [서체별 예시](gallery/font-examples) · [검증 보고서](FONT_TEST_REPORT.md)
