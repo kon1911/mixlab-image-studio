@@ -1,0 +1,23 @@
+{
+  "browser": "Chrome/158.0.8127.107",
+  "externalRequests": 0,
+  "uncaughtErrors": 0,
+  "consoleErrors": 0,
+  "expectedBlockedStylesheet": 1,
+  "checks": [
+    "menu specimens",
+    "load failure retains font",
+    "download inhibited while loading",
+    "last selection wins",
+    "five distinct font metrics",
+    "mixed input and multiline",
+    "long wrapping",
+    "mouse drag",
+    "weight options and restore",
+    "template CRUD and refresh",
+    "JSON round trip",
+    "reject foreign font ID preserves state",
+    "legacy JSON and normalized duplicate",
+    "mobile touch font selection"
+  ]
+}

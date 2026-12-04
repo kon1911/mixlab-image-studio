@@ -1,0 +1,39 @@
+Chrome/158.0.8127.107
+T06 PASS {"equal":true,"ellipsis":false,"length":120,"notice":""}
+PNG T06 {"width":1080,"height":1080,"diff":0,"same":true}
+T01 PASS
+T02 PASS
+PNG T02 {"width":1080,"height":1080,"diff":0,"same":true}
+T03 PASS
+PNG T03 {"width":1080,"height":1080,"diff":0,"same":true}
+T04 PASS
+PNG T04 {"width":1080,"height":1080,"diff":0,"same":true}
+T05 PASS
+PNG T05 {"width":1080,"height":1080,"diff":0,"same":true}
+T07 PASS
+T08 PASS
+PNG T08 {"width":1080,"height":1920,"diff":0,"same":true}
+T09 PASS
+T10 PASS
+T11 alpha 1:1 PASS
+PNG alpha-1x1 {"width":1080,"height":1080,"diff":0,"same":true}
+T11 alpha 4:5 PASS
+PNG alpha-4x5 {"width":1080,"height":1350,"diff":0,"same":true}
+T11 alpha 9:16 PASS
+PNG alpha-9x16 {"width":1080,"height":1920,"diff":0,"same":true}
+T12 allowed 4096 square PASS
+T12 8000 square rejected before decode PASS
+renamed.png PASS
+broken.png PASS
+broken.jpg PASS
+empty.png PASS
+unsupported.gif PASS
+last selection wins PASS
+rapid ratios PASS
+upload immediately followed by download PASS
+download available when committed PASS
+PNG immediate {"width":1080,"height":1920,"diff":0,"same":true}
+PNG template {"width":1080,"height":1920,"diff":0,"same":true}
+quota PASS
+invalid JSON PASS
+no unhandled JS errors PASS

@@ -1,0 +1,17 @@
+PNG upload PASS
+JPEG upload + blob release PASS
+drag PASS
+literal DOM text, script-like and event-like ordinary strings PASS
+unknown properties discarded PASS
+stored settings only PASS
+export 2 sanitized records PASS
+unsupported.gif decode delta 0 PASS
+renamed.png decode delta 0 PASS
+broken.jpg decode delta 0 PASS
+large.png decode delta 0 PASS
+over-edge.png decode delta 0 PASS
+over-file-limit.png decode delta 0 PASS
+decode-failure.png decode delta 1 PASS
+01-phishing-awareness restore and decoded pixel difference 0 PASS
+02-password-security restore and decoded pixel difference 0 PASS
+03-ai-security restore and decoded pixel difference 0 PASS

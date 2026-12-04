@@ -38,3 +38,13 @@ dialog [hidden]{display:none}#dialog-error{color:#ffbe95;font-size:.875rem}
 .dialog-actions button{padding:9px 14px}
 @media(max-width:620px){.row-actions button{min-height:44px}}
 .json-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(94px,1fr));gap:6px;margin-top:12px}.json-actions button{min-height:40px;padding:5px;color:var(--cyan);font-size:.8125rem}.json-actions button:disabled{opacity:.55}
+.font-field{grid-column:1/-1;margin-bottom:16px;min-width:0}
+#font-menu{border:1px solid var(--border);border-radius:7px;background:#101928}
+#font-name{cursor:pointer;font-size:.9rem;padding:10px 12px}
+#font-options{display:grid;gap:5px;padding:0 6px}
+#font-options button{display:grid;justify-items:start;text-align:left;gap:3px;padding:8px 10px;min-width:0}
+#font-options img{height:23px;width:auto;max-width:100%;object-fit:contain}
+#font-options strong,#font-options small{font-size:.77rem}#font-options small,#font-status{color:var(--muted);font-weight:400}
+#font-options .selected{border-color:var(--cyan);color:var(--cyan)}
+#font-reset{margin:7px;padding:6px}#font-status{display:block;font-size:.8rem;line-height:1.5}
+.thumb .sample-ink{display:block;width:26px;height:24px;background:currentColor;mask:var(--sample) center/contain no-repeat}

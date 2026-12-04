@@ -1,0 +1,27 @@
+{
+  "browser": "Chrome/158.0.8127.107",
+  "requestsByPhaseAndScheme": {
+    "startup": {
+      "file:": 7
+    },
+    "01 PNG": {
+      "blob:": 1
+    },
+    "02 JPEG": {
+      "blob:": 1
+    },
+    "03 text": {},
+    "04 style": {},
+    "05 drag": {},
+    "06 ratio": {},
+    "07 PNG download": {},
+    "08 template save": {},
+    "09 JSON import": {},
+    "10 JSON export": {},
+    "additional checks": {
+      "blob:": 4,
+      "data:": 3
+    }
+  },
+  "remoteRequests": 0
+}

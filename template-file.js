@@ -30,11 +30,15 @@ const TemplateFile = (() => {
     check([x,y].every(n => Number.isFinite(n) && n >= 0 && n <= 1),"좌표");
     check(Number.isInteger(size) && size >= 16 && size <= 256,"글자 크기");
     check(typeof color === "string" && /^#[0-9a-f]{6}$/i.test(color),"색상");
-    check(["400","700","900"].includes(weight),"굵기");
+    const fontId = Object.hasOwn(input.settings,"fontId") ? input.settings.fontId : "default";
+    check(fontId === "default" || fontCatalog.has(fontId),"글씨체");
+    const validWeight = fontId === "default" ? ["400","700","900"].includes(weight)
+      : fontCatalog.get(fontId)[3] ? typeof weight === "string" && /^[1-9]00$/.test(weight) && (fontId !== "noto-serif-kr" || weight !== "100") : weight === "400";
+    check(validWeight,"굵기");
     check(["left","center","right"].includes(align),"정렬");
     check([1,1.2,1.5,2].includes(leading),"줄 간격");
     check(dateOK(createdAt) && dateOK(updatedAt) && Date.parse(updatedAt) >= Date.parse(createdAt),"날짜");
-    return {id,name,settings:{ratio,text,x,y,size,color,weight,align,leading},createdAt,updatedAt};
+    return {id,name,settings:{ratio,text,x,y,size,color,weight,align,leading,fontId},createdAt,updatedAt};
   }
   function records(items) {
     if (!Array.isArray(items)) throw new Error("템플릿 목록은 배열이어야 합니다.");

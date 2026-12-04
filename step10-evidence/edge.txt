@@ -1,0 +1,17 @@
+Edg/158.0.4370.45
+PASS Edge local font
+PASS PNG upload
+PASS mixed Korean/English and multiline input
+PASS text edit redraw
+PASS size
+PASS color
+PASS weight
+PASS alignment
+PASS JPEG replacement preserves text and style
+PASS unsupported preserves entire canvas
+PASS corrupt PNG preserves entire canvas
+PASS mouse drag at desktop scale
+PASS mobile edit and redraw
+PASS touch drag at mobile scale
+PASS blank input clears text
+PASS long text remains bounded

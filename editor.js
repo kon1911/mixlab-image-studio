@@ -12,6 +12,7 @@ const alignments = ["left", "center", "right"];
 const clamp = (value, min, max) => Math.max(min, Math.min(max, value));
 const segmenter = new Intl.Segmenter("ko", { granularity: "grapheme" });
 const model = {
+  fontId: "default",
   ratio: "1:1",
   background: createPosterBackground(),
   text: copy.value,
@@ -27,7 +28,9 @@ const model = {
 function layoutText(ctx, state, width, height) {
   const margin = Math.ceil(width * 0.025);
   const maxWidth = width - margin * 2;
-  const lineHeight = Math.ceil(state.size * state.leading);
+  const metrics = ctx.measureText("가나다 Ágj");
+  const glyphHeight = state.fontId === "default" ? 0 : 2 * Math.max(metrics.actualBoundingBoxAscent, metrics.actualBoundingBoxDescent);
+  const lineHeight = Math.ceil(Math.max(state.size * state.leading, glyphHeight));
   if (!state.text.trim()) {
     return {left: 0, top: 0, width: 0, height: 0, lines: [], lineHeight, truncated: false};
   }
@@ -71,7 +74,7 @@ function renderComposition(target, state) {
   const scale = Math.max(width / w, height / h);
   ctx.clearRect(0, 0, width, height);
   ctx.drawImage(image, (width - w * scale) / 2, (height - h * scale) / 2, w * scale, h * scale);
-  ctx.font = state.weight + " " + state.size + 'px Arial, "Malgun Gothic", sans-serif';
+  ctx.font = state.weight + " " + state.size + 'px ' + canvasFamily(state.fontId);
   ctx.textAlign = state.align;
   ctx.textBaseline = "middle";
   ctx.fillStyle = state.color;
@@ -91,7 +94,7 @@ const downloadStatus = document.querySelector("#download-status");
 let imageLoading = false;
 let exporting = false;
 function updateDownloadButton() {
-  download.disabled = imageLoading || exporting;
+  download.disabled = fontLoading || imageLoading || exporting;
 }
 
 function setRatio(ratio) {
@@ -274,4 +277,4 @@ fileInput.addEventListener("change", async () => {
   }
 });
 refresh();
-
+initFontMenu();

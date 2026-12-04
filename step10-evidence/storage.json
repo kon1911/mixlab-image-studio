@@ -1,0 +1,29 @@
+{
+  "storageKeys": [
+    "mixlab.templates.v1"
+  ],
+  "recordKeys": [
+    "id",
+    "name",
+    "settings",
+    "createdAt",
+    "updatedAt"
+  ],
+  "settingsKeys": [
+    "ratio",
+    "text",
+    "x",
+    "y",
+    "size",
+    "color",
+    "weight",
+    "align",
+    "leading",
+    "fontId"
+  ],
+  "count": 2,
+  "literal": true,
+  "prototypeClean": true,
+  "unknownRemoved": true,
+  "fileNameOrData": false
+}

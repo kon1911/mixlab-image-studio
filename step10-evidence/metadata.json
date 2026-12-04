@@ -1,0 +1,41 @@
+{
+  "inputGPS": true,
+  "outputs": [
+    {
+      "file": "gps-output-1x1.png",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "size": [
+        1080,
+        1080
+      ]
+    },
+    {
+      "file": "gps-output-4x5.png",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "file": "gps-output-9x16.png",
+      "chunks": [
+        "IDAT",
+        "IEND",
+        "IHDR"
+      ],
+      "size": [
+        1080,
+        1920
+      ]
+    }
+  ]
+}

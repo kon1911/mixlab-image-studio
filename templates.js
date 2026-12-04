@@ -19,8 +19,8 @@
   let busy = false;
 
   function snapshot() {
-    const {ratio, text, x, y, size, color, weight, align, leading} = model;
-    return {ratio, text, x, y, size, color, weight, align, leading};
+    const {ratio, text, x, y, size, color, weight, align, leading, fontId} = model;
+    return {ratio, text, x, y, size, color, weight, align, leading, fontId};
   }
 
   function apply(settings) {
@@ -71,9 +71,7 @@
     }
   }
   function load(id, settings) {
-    apply(settings);
-    selected = id;
-    highlight();
+    selectFont(settings.fontId || "default", () => { apply(settings); selected = id; highlight(); });
   }
   function showList() {
     list.replaceChildren();
@@ -83,6 +81,11 @@
       const card = el("button","","template");
       card.dataset.template = item.id;
       const swatch = el("span","Aa","thumb swatch");
+      if (fontCatalog.has(item.settings.fontId)) {
+        const glyph = el("span","","sample-ink");
+        glyph.style.setProperty("--sample","url(./assets/fonts/"+item.settings.fontId+"/thumb.png)");
+        swatch.replaceChildren(glyph);
+      }
       swatch.style.color = item.settings.color;
       swatch.style.fontWeight = item.settings.weight;
       const caption = el("span","");

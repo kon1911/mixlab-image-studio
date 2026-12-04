@@ -1,0 +1,37 @@
+[
+  {
+    "id": "black-han-sans",
+    "sourceSHA256": "31960809284026681774a8e52dc19ebcad26cf69b0ad9d560f288296fbb52739",
+    "localFontSHA256": "1c254c2e3780c0a2de1f0ae0fce66daed80251cd7baa4097816ace58780b3d59",
+    "sameCmap": true,
+    "sameNameRecords": true
+  },
+  {
+    "id": "jua",
+    "sourceSHA256": "769677aef240bfc3b9965f2b50748075bff885e6c6992fc591a3fb268279f898",
+    "localFontSHA256": "7b7126ac7b4da4479d98174695c92efc8e798ba3c6703a201f77ca4e7449e93f",
+    "sameCmap": true,
+    "sameNameRecords": true
+  },
+  {
+    "id": "nanum-pen-script",
+    "sourceSHA256": "6f0d1ab29c7894010dc88831fb7a0a51edb79136e450344183de5b1a8b52bd43",
+    "localFontSHA256": "6f0d1ab29c7894010dc88831fb7a0a51edb79136e450344183de5b1a8b52bd43",
+    "sameCmap": true,
+    "sameNameRecords": true
+  },
+  {
+    "id": "noto-sans-kr",
+    "sourceSHA256": "194018e6b2b293a7964f037b25c0249ce1418bc9ab3c971060a03aa57861e252",
+    "localFontSHA256": "caeeb2cb38c9c107161c98770dc75ec42f05d3cedb89e847e797b24d8ae3d2e9",
+    "sameCmap": true,
+    "sameNameRecords": true
+  },
+  {
+    "id": "noto-serif-kr",
+    "sourceSHA256": "11f8d5de6f1b79195efba3828aaa2ec95c1178f5ae976fb23c8d53250a9938f3",
+    "localFontSHA256": "03d663df6c99e12bb2275c5b3514c362b31037c695c7695f0b58b72097dcda07",
+    "sameCmap": true,
+    "sameNameRecords": true
+  }
+]
